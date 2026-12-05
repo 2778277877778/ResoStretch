@@ -1,5 +1,9 @@
 # ResoStretch · 分辨率快捷切换器
 
+[![release](https://img.shields.io/github/v/release/2778277877778/ResoStretch?label=release)](https://github.com/2778277877778/ResoStretch/releases/latest)
+[![license](https://img.shields.io/github/license/2778277877778/ResoStretch)](LICENSE)
+[![platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D6)](https://github.com/2778277877778/ResoStretch/releases/latest)
+
 > 一个 62 KB 的 Windows 绿色小工具：**按一下热键就把屏幕切到 1600×1200（或任意 4:3 分辨率），再按一下回到 2K。**
 > 专为「打游戏要 4:3 拉伸」这类需求做的。
 
@@ -48,9 +52,11 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 产物在 `dist\ResoStretch.exe`，直接双击运行即可。
 
-### 方式二：直接拿 exe
+### 方式二：直接下载预编译版
 
-编译产物没有进仓库（仓库只存源码）。按上面的命令编译一次就有了，或者在你的构建机上下载。
+到 **[Releases](https://github.com/2778277877778/ResoStretch/releases/latest)** 下载 `ResoStretch.exe`，双击即用（Windows 10 / 11，无需安装任何运行库）。
+
+编译产物不进仓库（仓库只存源码），Release 里的 exe 由仓库中的 `build.ps1` 编译，并附带 SHA256 校验值。
 
 ### 第一次运行
 
