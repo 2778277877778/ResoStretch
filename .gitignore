@@ -1,0 +1,21 @@
+# 编译产物
+dist/
+package/
+package_src/
+repo/
+*.exe
+*.pdb
+*.ico
+obj/
+
+# 运行时生成
+ResoStretch.ini
+diag.txt
+诊断报告.txt
+shots/
+
+# 编辑器 / 系统
+.vs/
+.idea/
+Thumbs.db
+desktop.ini
